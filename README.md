@@ -4,7 +4,7 @@
 ## Description
 This repository contains the code and resources used for the associated bachelor thesis. 
 It includes preprocessing and helper functions for data preparation, 
-example data obtained from the Human Connectome Project (HCP), 
+example data obtained from the Human Connectome Project (HCP) (not in the Git version), 
 and a sample of the preprocessed data. 
 The repository also contains the code for generating all datasets, including augmented versions, 
 as well as the training and testing scripts. 
